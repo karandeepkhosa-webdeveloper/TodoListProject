@@ -51,8 +51,8 @@ function handleCheckBox(event) {
     let id = event.target.parentElement.parentElement.parentElement.id;
     axios.put(`https://6b22483c41ba3cb43e9040cb.mockapi.io/todoAPI/${id}`,
         {
-            todo: event.target.parentElement.dataset.todo,
-            todoDescription: event.target.parentElement.dataset.todoDescription,
+            todo: event.target.parentElement.parentElement.parentElement.dataset.todo,
+            todoDescription: event.target.parentElement.parentElement.parentElement.dataset.todoDescription,
             isDone: event.target.checked
         }
     )
